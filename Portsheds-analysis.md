@@ -6,6 +6,7 @@ For each port, a fixed travel time is calculated (ie 1 hour) and used to assess 
 ### Marketsheds
 Each pixel in the study area (the globe) is assigned to the nearest port, creating a global coverage of nearest point.
 
+_Figure 1 - Uzbekistan cities with overlapping travel time sheds (30 mins yellow, 60 mins red), alongside the marketseds in blue below_
 ![Exploration of market calculations using Uzbekistan cities as an example](https://github.com/worldbank/INFRA_SAP/blob/master/Documentation/UZB_Market_Shed_comparison.JPG)
 
 ## Analytics
