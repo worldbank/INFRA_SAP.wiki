@@ -6,7 +6,7 @@ For each port, a fixed travel time is calculated (ie 1 hour) and used to assess 
 ### Marketsheds
 Each pixel in the study area (the globe) is assigned to the nearest port, creating a global coverage of nearest point.
 
-<IMG TO GO HERE>
+![Exploration of market calculations using Uzbekistan cities as an example](https://github.com/worldbank/INFRA_SAP/blob/master/Documentation/UZB_Market_Shed_comparison.JPG)
 
 ## Analytics
 Based on both of these calculations, we can summarize a number of variables 
