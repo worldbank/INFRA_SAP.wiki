@@ -1,0 +1,12 @@
+Calculating marktet sheds based on travel time is an established tool, although the scale, methods, and destinations vary between applications. In this case, we are leveraging the global friction surface 2015 to calculate travel time to ~175 ports across the globe. Using travel time, we can calculate two types of market sheds:
+
+### Overlapping fixed travel times
+For each port, a fixed travel time is calculated (ie 1 hour) and used to assess the port shed. These travel sheds can overlap, identifying areas of potential competition
+
+### Marketsheds
+Each pixel in the study area (the globe) is assigned to the nearest port, creating a global coverage of nearest point.
+
+<IMG TO GO HERE>
+
+## Analytics
+Based on both of these calculations, we can summarize a number of variables 
