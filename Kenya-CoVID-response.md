@@ -29,3 +29,22 @@ We leverage the methodology of the [Global Friction Surface 2015](https://develo
 
 # Final Data
 The compiled datasets for this project have been catalogued in the [World Bank's data catalog](https://datacatalog.worldbank.org/)
+
+## Facilities
+* electrification - column startElec (settlement was classified as electrified in 2018)
+* gsm#g - is facility covered by GSM coverage. 1 and 2 mean yes they are covered, 3 means they are not.
+* CCF_ACC - access to critical care facilities using the OpenStreetMap road network. Time is measured in minutes
+* HOS_ACC - access to hospitals using the OpenStreetMap road network. Time is measured in minutes
+* MYWARD - ID matching the primary key 'ID_4' in the wards dataset (described below). This may not match the column Ward in the facilities dataset, as that comes directly from the facility census.
+
+### Wards
+* CC_1hr - ward population within a 1 hour drive of a critical care facility
+* CC_4hr - ward population within a 4 hour drive of a critical care facility
+* ALL_1hr - ward population within a 1 hour drive of any health care facility
+* ALL_4hr - ward population within a 4 hour drive of any health care facility
+* ppp_prj_20 - total ward population (from worldpop 2020)
+* VUL_POP - total vulnerable population in ward (created through combination of CoVID hospitalization rates and demographic breakdowns from WorldPop)
+* URB_POP - urban populaiton in ward. Urban areas are defined according the the population density metric created by the European Commission and endorsed by the UN and the WB. (LINK)
+* sPop - Population of settlements (from electrification data), this suffers from MAUP
+* ePop - Electrified population in settlements, NOT CALIBRATED with overall electrification rate
+* ePop2 - Electrified population in settlements calibrated with official electrification numbers
