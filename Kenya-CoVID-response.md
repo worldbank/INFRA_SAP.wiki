@@ -26,3 +26,6 @@ The [Global Electrification Platform](https://electrifynow.energydata.info/) is 
 * facilities: all health facilities are attached to a settlement, and that settlement's electrification status is attached to the facility. **Note that the individual facility may have independant source of electricity, such as a diesil generator, we have no capacity to assess that.**
 ### Market access
 We leverage the methodology of the [Global Friction Surface 2015](https://developers.google.com/earth-engine/datasets/catalog/Oxford_MAP_friction_surface_2015_v1_0) to develop a travel surface for the entire country. Using code in this repository, we measure travel time across the country to nearest hospital, and critical-care facility.
+
+# Final Data
+The compiled datasets for this project have been catalogued in the [World Bank's data catalog](https://datacatalog.worldbank.org/)
