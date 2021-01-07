@@ -1,5 +1,15 @@
 In support of the World Bank's ongoing support to the CoVID response in Africa, the INFRA-SAP team has partnered with the Chief Economist of HD to analyze the preparedness of the health system to respond to CoVID, focusing on ideas around infrastructure: access to facilities, demographics, electrification, and connectivity.
 
+# Methodology
+We have received data describing ~11,000 health facilities in Kenya, ranging from pharmacies to ICU-enabled hospitals; ~70 of these have been identified as critical care locations in CoVID planning. The goal of this analysis is to map access to these facilites, and identify their capacity as it relates to infrastructure. To do this, we will compare the locations of facilities to:
+- Electrification (as defined by the [Global Electrification Platform](https://electrifynow.energydata.info/))
+- Cellular coverage (as defined by the GSMA, see [here for World Bank staff](https://datacatalog.worldbank.org/dataset/world-gsma-cellular-coverage) or [here for general information](https://www.gsma.com/coverage/) 
+- Market access 
+
+For market access we measure travel time to nearest health facility, and travel time to nearest critical-care facility. Using these access maps, we summarize population with access to services at the ward level across the country.
+![Travel time to any facility](https://github.com/worldbank/INFRA_SAP/blob/master/Documentation/TT_any_facility.png)
+![Ward-level population with access to facilities](https://github.com/worldbank/INFRA_SAP/blob/master/Documentation/WARDS_AllFacilities_PopulationWithoutAccess.png)
+
 # [Data Sources](https://datacatalog.worldbank.org/dataset/infrastructure-assessment-health-facilities)
 This project relies on a large, disparate set of data:
 
